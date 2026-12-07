@@ -166,6 +166,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
+- [open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) - Zero-dependency CLI and agent skill for multi-brand white-hat backlink discovery, anchor-text risk auditing, GitHub PR merge syncing, live HTTP link verification, and official-API syndication. *By [@Alexanderhe1212](https://github.com/Alexanderhe1212)*
 
 ### Communication & Writing
 
